@@ -180,8 +180,17 @@
       "best_mandi": "Vashi APMC Navi Mumbai",
       "net_margin_inr_per_ton": 155262.0,
       "summary": "As your AgriTwin Orchestrator, here is the optimized farm-to-mandi operational plan:\n\n*   **Irrigation/Soil:** Soil moisture gap at 0.129 indicates critical deficit. Apply 12\u201318mm of irrigation tonigh"
+    },
+    {
+      "timestamp_utc": "2026-12-02T23:05:54.804750+00:00",
+      "farm_hub": "Satara (Strawberry / Tomato Belt)",
+      "crop": "Strawberry",
+      "blight_risk": 12.0,
+      "best_mandi": "Vashi APMC Navi Mumbai",
+      "net_margin_inr_per_ton": 155262.0,
+      "summary": "As AgriTwin, here is your field-to-market optimization strategy:\n\n*   **Irrigation/Soil:** Soil moisture is critical (0.157 vs. target); execute **12\u201318mm irrigation tonight** to bridge the 0.143 defi"
     }
   ],
-  "total_simulations": 20,
-  "last_run_utc": "2026-12-01T17:50:54.279033+00:00"
+  "total_simulations": 21,
+  "last_run_utc": "2026-12-02T23:05:54.804750+00:00"
 }
