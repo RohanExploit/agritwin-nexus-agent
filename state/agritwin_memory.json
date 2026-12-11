@@ -252,8 +252,17 @@
       "best_mandi": "Vashi APMC Navi Mumbai",
       "net_margin_inr_per_ton": 155245.0,
       "summary": "* **Irrigation & Soil:** Soil moisture deficit (0.17 gap) with high evaporation ($ET_0$ 5.53mm) requires immediate drip/sprinkler irrigation of 12\u201318mm tonight to protect root zones.\n* **Blight Protec"
+    },
+    {
+      "timestamp_utc": "2026-12-11T16:54:05.926573+00:00",
+      "farm_hub": "Satara (Strawberry / Tomato Belt)",
+      "crop": "Strawberry",
+      "blight_risk": 12.0,
+      "best_mandi": "Vashi APMC Navi Mumbai",
+      "net_margin_inr_per_ton": 155245.0,
+      "summary": "**AgriTwin Orchestration Report:**\n\n*   **Irrigation/Soil:** Soil moisture is critically low (0.129). Deploy 12\u201318mm of precision irrigation tonight to bridge the 0.171 gap and offset high evapotransp"
     }
   ],
-  "total_simulations": 28,
-  "last_run_utc": "2026-12-10T15:46:05.928539+00:00"
+  "total_simulations": 29,
+  "last_run_utc": "2026-12-11T16:54:05.926573+00:00"
 }
