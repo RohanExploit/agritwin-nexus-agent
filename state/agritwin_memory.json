@@ -2,15 +2,6 @@
   "agent_name": "AgriTwin Harvest & Cold-Chain Orchestrator",
   "twin_history": [
     {
-      "timestamp_utc": "2026-11-18T08:52:50.400298+00:00",
-      "farm_hub": "Satara (Strawberry / Tomato Belt)",
-      "crop": "Strawberry",
-      "blight_risk": 12.0,
-      "best_mandi": "Vashi APMC Navi Mumbai",
-      "net_margin_inr_per_ton": 155262.0,
-      "summary": "**AgriTwin Orchestration Report:**\n\n*   **Irrigation/Soil:** Soil moisture is critical (0.132 vs. required 0.300). Apply **12\u201318mm of irrigation tonight** to bridge the 0.168 moisture gap and mitigate"
-    },
-    {
       "timestamp_utc": "2026-11-19T09:09:22.302985+00:00",
       "farm_hub": "Satara (Strawberry / Tomato Belt)",
       "crop": "Strawberry",
@@ -270,8 +261,17 @@
       "best_mandi": "Vashi APMC Navi Mumbai",
       "net_margin_inr_per_ton": 155245.0,
       "summary": "As **AgriTwin Orchestrator**, here is your optimized farm-to-mandi operational directive:\n\n*   **Irrigation/Soil:** Soil moisture is critically low (0.129). Deploy 12\u201318mm irrigation tonight to bridge"
+    },
+    {
+      "timestamp_utc": "2026-12-19T06:44:24.386474+00:00",
+      "farm_hub": "Satara (Strawberry / Tomato Belt)",
+      "crop": "Strawberry",
+      "blight_risk": 12.0,
+      "best_mandi": "Vashi APMC Navi Mumbai",
+      "net_margin_inr_per_ton": 155245.0,
+      "summary": "As your AgriTwin Orchestrator, here is the operational summary for today\u2019s harvest-ready run:\n\n*   **Irrigation/Soil:** Soil moisture is critically low (0.129). Deploy 12\u201318mm of irrigation tonight to"
     }
   ],
-  "total_simulations": 36,
-  "last_run_utc": "2026-12-18T06:58:08.578943+00:00"
+  "total_simulations": 37,
+  "last_run_utc": "2026-12-19T06:44:24.386474+00:00"
 }
