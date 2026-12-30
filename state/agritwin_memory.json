@@ -2,15 +2,6 @@
   "agent_name": "AgriTwin Harvest & Cold-Chain Orchestrator",
   "twin_history": [
     {
-      "timestamp_utc": "2026-11-29T09:07:33.591503+00:00",
-      "farm_hub": "Satara (Strawberry / Tomato Belt)",
-      "crop": "Strawberry",
-      "blight_risk": 12.0,
-      "best_mandi": "Vashi APMC Navi Mumbai",
-      "net_margin_inr_per_ton": 155262.0,
-      "summary": "Here is the AgriTwin operational summary:\n\n*   **Irrigation/Soil:** Soil moisture deficit is critical (0.165 gap); apply 12\u201318mm of irrigation tonight to compensate for high evapotranspiration (4.84mm"
-    },
-    {
       "timestamp_utc": "2026-11-30T10:16:15.894721+00:00",
       "farm_hub": "Satara (Strawberry / Tomato Belt)",
       "crop": "Strawberry",
@@ -270,8 +261,17 @@
       "best_mandi": "Vashi APMC Navi Mumbai",
       "net_margin_inr_per_ton": 155245.0,
       "summary": "As your AgriTwin Orchestrator, here is the operational summary:\n\n*   **Irrigation/Soil:** Soil moisture is critical (0.135) with a 0.165 gap. Immediate deep irrigation of **12\u201318mm** is required tonig"
+    },
+    {
+      "timestamp_utc": "2026-12-30T08:17:23.844570+00:00",
+      "farm_hub": "Satara (Strawberry / Tomato Belt)",
+      "crop": "Strawberry",
+      "blight_risk": 12.0,
+      "best_mandi": "Vashi APMC Navi Mumbai",
+      "net_margin_inr_per_ton": 155245.0,
+      "summary": "Here is your AgriTwin optimization summary:\n\n*   **Irrigation/Soil:** Soil moisture is critical (0.146); apply **12\u201318mm of irrigation tonight** to bridge the 0.154 moisture gap and compensate for hig"
     }
   ],
-  "total_simulations": 47,
-  "last_run_utc": "2026-12-29T08:40:43.589164+00:00"
+  "total_simulations": 48,
+  "last_run_utc": "2026-12-30T08:17:23.844570+00:00"
 }
